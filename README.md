@@ -1,4 +1,24 @@
 # ChallengePaymentLandingPage
+**Challenge Title**
+Payment Landing Page
+
+**Challenge Description**
+We need a landing page for every type of website/app. It helps users to get to know about our product. In this challenge, You’ll create a Payment Landing Page for a fictional Payment App.
+
+**Difficulty Level**
+Beginner
+
+**Tags**
+FRONTEND
+
+**Learning**
+You'll learn to build a Payment Landing Page for a fictional Payment App and you'll learn to make it responsive and mobile-friendly. You're definitely going to love this challenge. So what are you waiting for?
+
+**Requirements**
+
+- Show hover effect of all the elements
+- Show hamburger menu on mobile devices
+- Make it responsive
 
 This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 18.0.4.
 
